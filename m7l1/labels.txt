@@ -1,0 +1,4 @@
+0 Kedi
+1 Köpek
+2 Balık
+3 Kuş
