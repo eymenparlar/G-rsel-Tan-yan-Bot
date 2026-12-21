@@ -9,4 +9,5 @@ VE BU MODELİ YÜKLEDİM(EXPORT MODEL) VE VS CODE A YAPIŞTIRDIM VE BİR KAÇ AY
 
 
 
+<img width="1920" height="1080" alt="2026-12-21 (1)" src="https://github.com/user-attachments/assets/d327021f-e0a1-455b-bf50-700da541262a" />
 
